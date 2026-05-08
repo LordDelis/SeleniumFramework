@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN" monitorInterval="30">
+
+    <!-- 🔹 Reusable Properties -->
+    <Properties>
+        <Property name="logDir">logs</Property>
+        <Property name="pattern">
+            %d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %C{1} - %msg%n
+        </Property>
+        <Property name="errorPattern">
+            %d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %C{3}.%M:%L - %msg%n%throwable
+        </Property>
+    </Properties>
+
+    <Appenders>
+
+        <!-- 🔹 Console Appender -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="${pattern}"/>
+        </Console>
+
+        <!-- 🔹 General Rolling File Appender -->
+        <RollingFile name="FileLogger"
+                     fileName="${logDir}/app.log"
+                     filePattern="${logDir}/archive/app-%d{yyyy-MM-dd}-%i.log.gz"
+                     append="true">
+
+            <PatternLayout pattern="${pattern}"/>
+
+            <Policies>
+                <!-- Rotate daily -->
+                <TimeBasedTriggeringPolicy interval="1"/>
+
+                <!-- Rotate when file reaches 10MB -->
+                <SizeBasedTriggeringPolicy size="10 MB"/>
+            </Policies>
+
+            <!-- Keep last 10 files -->
+            <DefaultRolloverStrategy max="10"/>
+
+            <!-- Exclude ERROR logs -->
+            <Filters>
+                <ThresholdFilter level="error" onMatch="DENY" onMismatch="ACCEPT"/>
+            </Filters>
+        </RollingFile>
+
+        <!-- 🔹 Error Rolling File Appender -->
+        <RollingFile name="ErrorFileLogger"
+                     fileName="${logDir}/error.log"
+                     filePattern="${logDir}/archive/error-%d{yyyy-MM-dd}-%i.log.gz"
+                     append="true">
+
+            <PatternLayout pattern="${errorPattern}"/>
+
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1"/>
+                <SizeBasedTriggeringPolicy size="5 MB"/>
+            </Policies>
+
+            <DefaultRolloverStrategy max="5"/>
+
+            <!-- Only ERROR logs -->
+            <Filters>
+                <ThresholdFilter level="error" onMatch="ACCEPT" onMismatch="DENY"/>
+            </Filters>
+        </RollingFile>
+
+    </Appenders>
+
+    <Loggers>
+
+        <!-- 🔹 Framework Logger -->
+        <Logger name="com.myselenium" level="debug" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+            <AppenderRef ref="ErrorFileLogger"/>
+        </Logger>
+
+        <!-- 🔹 Reduce Selenium noise -->
+        <Logger name="org.openqa.selenium" level="warn"/>
+        <Logger name="org.apache.http" level="warn"/>
+
+        <!-- 🔹 Root Logger (fallback for everything else) -->
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="FileLogger"/>
+        </Root>
+
+    </Loggers>
+
+</Configuration>

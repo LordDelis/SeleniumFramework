@@ -1,0 +1,53 @@
+2026-04-22 06:01:05 [main] INFO  BaseClass - Config file loaded gracefully ✅✅
+2026-04-22 06:01:05 [main] INFO  BaseClass - Setting up web driver for: LoginPageTest
+2026-04-22 06:01:29 [main] INFO  BaseClass - Chrome Driver instance is created
+2026-04-22 06:01:39 [main] INFO  BaseClass - Web driver has been initialized and Browser maximized
+2026-04-22 06:01:39 [main] INFO  ActionDriver - Web driver instance is created
+2026-04-22 06:01:39 [main] INFO  BaseClass - Action Driver instance is created
+2026-04-22 06:01:39 [main] INFO  LoginPageTest - Login Test setup complete ✅✅
+2026-04-22 06:01:39 [main] INFO  ActionDriver - Waiting for element to be visible
+2026-04-22 06:01:39 [main] INFO  ActionDriver - Entered text ----> admin into Element with name: username
+2026-04-22 06:01:39 [main] INFO  ActionDriver - Waiting for element to be visible
+2026-04-22 06:01:39 [main] INFO  ActionDriver - Entered text ----> admin into Element with name: password
+2026-04-22 06:01:39 [main] INFO  ActionDriver - Waiting for element to be clickable
+2026-04-22 06:01:41 [main] INFO  ActionDriver - Clicked element ---->Element with class: oxd-button oxd-button--medium oxd-button--main orangehrm-login-button
+2026-04-22 06:01:42 [main] INFO  ActionDriver - Waiting for element to be visible
+2026-04-22 06:01:42 [main] INFO  ActionDriver - Waiting for element to be visible
+2026-04-22 06:01:42 [main] INFO  ActionDriver - Found text Invalid credentials
+2026-04-22 06:01:42 [main] INFO  BaseClass - Graceful shutdown
+2026-04-22 06:06:40 [main] INFO  BaseClass - Config file loaded gracefully ✅✅
+2026-04-22 06:06:40 [main] INFO  BaseClass - Setting up web driver for: LoginPageTest
+2026-04-22 06:06:44 [main] INFO  BaseClass - Chrome Driver instance is created
+2026-04-22 06:06:56 [main] INFO  BaseClass - Web driver has been initialized and Browser maximized
+2026-04-22 06:06:56 [main] INFO  ActionDriver - Web driver instance is created
+2026-04-22 06:06:56 [main] INFO  BaseClass - Action Driver instance is created
+2026-04-22 06:06:56 [main] INFO  LoginPageTest - Login Test setup complete ✅✅
+2026-04-22 06:06:56 [main] INFO  ActionDriver - Waiting for element to be visible
+2026-04-22 06:06:56 [main] INFO  ActionDriver - Entered text ----> admin into Element with name: username
+2026-04-22 06:06:56 [main] INFO  ActionDriver - Waiting for element to be visible
+2026-04-22 06:06:56 [main] INFO  ActionDriver - Entered text ----> admin into Element with name: password
+2026-04-22 06:06:56 [main] INFO  ActionDriver - Waiting for element to be clickable
+2026-04-22 06:06:58 [main] INFO  ActionDriver - Clicked element ---->Element with class: oxd-button oxd-button--medium oxd-button--main orangehrm-login-button
+2026-04-22 06:06:58 [main] INFO  ActionDriver - Waiting for element to be visible
+2026-04-22 06:06:58 [main] INFO  ActionDriver - Waiting for element to be visible
+2026-04-22 06:06:58 [main] INFO  ActionDriver - Found text Invalid credentials
+2026-04-22 06:06:58 [main] INFO  ActionDriver - Texts matching: Invalid credentials equals Invalid credentials
+2026-04-22 06:06:59 [main] INFO  BaseClass - Graceful shutdown
+2026-04-22 06:12:17 [main] INFO  BaseClass - Config file loaded gracefully ✅✅
+2026-04-22 06:12:17 [main] INFO  BaseClass - Setting up web driver for: LoginPageTest
+2026-04-22 06:12:21 [main] INFO  BaseClass - Chrome Driver instance is created
+2026-04-22 06:12:27 [main] INFO  BaseClass - Web driver has been initialized and Browser maximized
+2026-04-22 06:12:27 [main] INFO  ActionDriver - Web driver instance is created
+2026-04-22 06:12:27 [main] INFO  BaseClass - Action Driver instance is created
+2026-04-22 06:12:27 [main] INFO  LoginPageTest - Login Test setup complete ✅✅
+2026-04-22 06:12:29 [main] INFO  ActionDriver - Waiting for element Element with name: username to be visible
+2026-04-22 06:12:30 [main] INFO  ActionDriver - Entered text ----> admin into Element with name: username
+2026-04-22 06:12:30 [main] INFO  ActionDriver - Waiting for element Element with name: password to be visible
+2026-04-22 06:12:30 [main] INFO  ActionDriver - Entered text ----> admin into Element with name: password
+2026-04-22 06:12:30 [main] INFO  ActionDriver - Waiting for element to be clickable
+2026-04-22 06:12:31 [main] INFO  ActionDriver - Clicked element ---->Element with class: oxd-button oxd-button--medium oxd-button--main orangehrm-login-button
+2026-04-22 06:12:31 [main] INFO  ActionDriver - Waiting for element Element with class: oxd-text oxd-text--p oxd-alert-content-text to be visible
+2026-04-22 06:12:31 [main] INFO  ActionDriver - Waiting for element Element with class: oxd-text oxd-text--p oxd-alert-content-text to be visible
+2026-04-22 06:12:31 [main] INFO  ActionDriver - Found text Invalid credentials
+2026-04-22 06:12:31 [main] INFO  ActionDriver - Texts matching: Invalid credentials equals Invalid credentials
+2026-04-22 06:12:32 [main] INFO  BaseClass - Graceful shutdown

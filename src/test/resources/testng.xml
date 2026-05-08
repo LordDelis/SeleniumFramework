@@ -1,0 +1,8 @@
+<suite name="OrangeHRM Suite">
+    <test name="OrangeHRM Test">
+        <classes>
+            <class name="com.myselenium.testCases.LoginPageTest"/>
+<!--            <class name="com.myselenium.testCases.HomePageTest"/>-->
+        </classes>
+    </test>
+</suite>
